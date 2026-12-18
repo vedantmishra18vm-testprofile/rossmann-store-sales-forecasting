@@ -1,0 +1,20 @@
+# Rossmann Store Sales Forecasting
+
+A machine learning project focused on forecasting
+sales for Rossmann stores.
+
+## Models
+
+- LightGBM
+- LSTM
+- SARIMA
+- Prophet
+
+## Project Structure
+
+- notebooks/ - Data analysis and ML experiments
+- src/ - Python source code
+- data/ - Local datasets
+- models/ - Local trained model artifacts
+
+Datasets and trained models are excluded from Git.
